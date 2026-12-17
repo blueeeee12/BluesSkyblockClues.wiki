@@ -2,7 +2,7 @@
 
 ## The menu
 
-Press **K** or type `/oneforall` to open it. You can change the key in **General > Menu > Menu key**.
+Press **K** or type `/bsc` to open it. You can change the key in **General > Menu > Menu key**.
 
 - The sidebar is split into four sections: **Combat**, **Mining**, **General** and **Looks**. Click a section's name to open or close it.
 - Each tab is made of drop-down sections. Click a section to open it; the switch on its right turns the whole feature on or off.
@@ -30,8 +30,8 @@ Hotkeys don't work while a menu or chat is open.
 
 | Command | What it does |
 | --- | --- |
-| `/oneforall` | Opens the menu |
-| `/oneforall search` | Opens the item search |
+| `/bsc` or `/bluesskyblockclues` | Opens the menu |
+| `/bluesskyblockclues search` | Opens the item search |
 | `/wp add` | Adds a waypoint where you stand to the current route |
 | `/wp remove` | Removes the last waypoint |
 | `/wp skip` | Skips the next vein on the mineshaft route |

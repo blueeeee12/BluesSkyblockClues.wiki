@@ -1,4 +1,4 @@
-**OneForAll**
+**BluesSkyblockClues**
 
 - [Home](Home)
 - [Installation](Installation)

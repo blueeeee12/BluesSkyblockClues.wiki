@@ -4,7 +4,7 @@ Under **Combat > Dungeons**.
 
 ## Secret routes
 
-OneForAll works out which room you're in from the blocks in the middle of it, then shows that room's route from the [Secret Routes](https://github.com/yourboykyle/SecretRoutes) mod:
+BluesSkyblockClues works out which room you're in from the blocks in the middle of it, then shows that room's route from the [Secret Routes](https://github.com/yourboykyle/SecretRoutes) mod:
 
 - the path to walk, etherwarp spots, blocks to mine or click, superboom spots, and the next secret
 - the route moves on when you collect the secret, or with the **Next secret** and **Previous secret** keys
@@ -42,4 +42,4 @@ The **Terminal helper** colors what to click in every terminal: red panes, numbe
 - **Wither and blood door** outlines, through walls.
 - **Watcher move timer** in the blood room.
 - **Mimic**: an alert when it dies (and an optional party message), and trapped chests outlined until then on floors 6 and 7.
-- **Save nearby names to a file**: if something isn't detected right, use this in that spot and send the file from `config/oneforall/debug-dump.txt` with your bug report.
+- **Save nearby names to a file**: if something isn't detected right, use this in that spot and send the file from `config/bluesskyblockclues/debug-dump.txt` with your bug report.

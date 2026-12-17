@@ -1,8 +1,8 @@
-# OneForAll
+# BluesSkyblockClues
 
-OneForAll is a client-side Fabric mod for Hypixel SkyBlock on Minecraft 26.2. It started as a mining helper (it used to be called blueminingclues) and now also covers slayers and dungeons. The goal is to have everything you need for SkyBlock in one mod.
+BluesSkyblockClues is a client-side Fabric mod for Hypixel SkyBlock on Minecraft 26.2. It started as a mining helper (it used to be called blueminingclues) and now also covers slayers and dungeons. The goal is to have everything you need for SkyBlock in one mod.
 
-Press **K** in game (or type `/oneforall`) to open the menu.
+Press **K** in game (or type `/bsc`) to open the menu.
 
 ## Pages
 
@@ -17,8 +17,8 @@ Press **K** in game (or type `/oneforall`) to open the menu.
 
 ## Before you use it
 
-Hypixel does not approve any mod, and you use OneForAll at your own risk. Features that could count as an unfair advantage are off by default and say so in the menu.
+Hypixel does not approve any mod, and you use BluesSkyblockClues at your own risk. Features that could count as an unfair advantage are off by default and say so in the menu.
 
 ## License
 
-GPL-3.0. OneForAll builds on other open-source projects, credited in [CREDITS.md](https://github.com/blueeeee12/OneForAll/blob/main/CREDITS.md).
+GPL-3.0. BluesSkyblockClues builds on other open-source projects, credited in [CREDITS.md](https://github.com/blueeeee12/BluesSkyblockClues/blob/main/CREDITS.md).
