@@ -1,1 +1,24 @@
-Welcome to the OneForAll wiki!
+# OneForAll
+
+OneForAll is a client-side Fabric mod for Hypixel SkyBlock on Minecraft 26.2. It started as a mining helper (it used to be called blueminingclues) and now also covers slayers and dungeons. The goal is to have everything you need for SkyBlock in one mod.
+
+Press **K** in game (or type `/oneforall`) to open the menu.
+
+## Pages
+
+- [Installation](Installation): what you need and where the files go
+- [Getting started](Getting-Started): the menu, search, hotkeys, moving on-screen text, commands
+- [Mining](Mining): trackers, waypoints, routes, Crystal Hollows, Glacite Mineshafts, Scatha
+- [Slayers](Slayers): boss timer and warnings for each slayer
+- [Dungeons](Dungeons): secret routes, puzzle solvers, terminals, map, doors
+- [General features](General-Features): inventory, tooltips, chat, HUD, music and video
+- [Looks](Looks): visuals, cosmetics, crosshair, viewmodel
+- [Updates and FAQ](Updates-and-FAQ): automatic updates, the rename, common problems, reporting bugs
+
+## Before you use it
+
+Hypixel does not approve any mod, and you use OneForAll at your own risk. Features that could count as an unfair advantage are off by default and say so in the menu.
+
+## License
+
+GPL-3.0. OneForAll builds on other open-source projects, credited in [CREDITS.md](https://github.com/blueeeee12/OneForAll/blob/main/CREDITS.md).
